@@ -1,4 +1,5 @@
 1. Log into https://cascade.chapman.edu/login.act
+
 1. Navigate to the directory at Sites > Chapman.edu > Landing 
 1. Navigate to each Landing subdirectory (Argyros-School, College-of-Performing-Arts, etc…)
 1. For each page in the subdirectory:  
